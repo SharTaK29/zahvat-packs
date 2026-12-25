@@ -1,0 +1,379 @@
+# Автомобили
+Жигули «копейка» | ВАЗ-2101
+Нива | ВАЗ-2121
+Волга ГАЗ-21 | ГАЗ-21
+Запорожец | ЗАЗ-965
+Москвич-412
+УАЗ «буханка» | УАЗ-452
+Volkswagen Жук | Volkswagen Käfer
+Mini | en:Mini
+Ford Mustang
+Chevrolet Camaro
+Porsche 911
+Ferrari F40
+Lamborghini Countach
+Tesla Model S
+Mercedes G-класс | Mercedes-Benz G-класс
+Hummer H1
+DeLorean | DeLorean DMC-12
+Fiat 500
+Citroën 2CV
+Volkswagen T1 | Volkswagen Type 2
+Jeep Wrangler
+Ford Model T
+
+# Самолёты и вертолёты
+Ту-154
+Ан-225 «Мрия» | Ан-225
+Boeing 747
+Airbus A380
+Конкорд
+Ту-144
+Су-27
+МиГ-29
+F-22 Raptor | Lockheed Martin F-22 Raptor
+Ил-76
+Ан-2
+Sukhoi Superjet 100
+Boeing 737
+Ми-8
+Ка-52
+Ми-24
+Ил-2
+SR-71 Blackbird | Lockheed SR-71 Blackbird
+B-2 Spirit | Northrop B-2 Spirit
+Флайер братьев Райт | Флайер-1
+Кукурузник По-2 | По-2
+
+# Корабли
+Титаник
+Крейсер «Аврора» | Аврора (крейсер)
+Барк «Крузенштерн» | Крузенштерн (барк)
+Ледокол «Ленин» | Ленин (атомный ледокол)
+Адмирал Кузнецов | Адмирал Кузнецов (авианосец)
+Катти Сарк
+Queen Mary 2
+Мэйфлауэр | Мэйфлауэр (корабль)
+Ракета на подводных крыльях | Ракета (тип судов на подводных крыльях)
+Ваза | Ваза (корабль)
+Санта-Мария | Санта-Мария (каравелла)
+Бисмарк | Бисмарк (линкор)
+Ямато | Ямато (линкор)
+Пётр Великий | Пётр Великий (тяжёлый атомный ракетный крейсер)
+Крейсер «Варяг» | Варяг (крейсер, 1899)
+Symphony of the Seas
+Арктика | Арктика (атомный ледокол, 1972)
+Подводная лодка «Курск» | Курск (атомная подводная лодка)
+Бригантина | Бригантина (судно)
+Подводная лодка «Дмитрий Донской» | ТК-208 «Дмитрий Донской»
+
+# Транспорт
+Трамвай
+Троллейбус
+Автобус
+Электричка | Электропоезд
+Паровоз
+Монорельс
+Фуникулёр
+Канатная дорога | Подвесная канатная дорога
+Дирижабль
+Воздушный шар | en:Hot air balloon
+Вертолёт
+Гидроцикл
+Сегвей
+Квадроцикл
+Снегоход
+Катамаран | en:Catamaran
+Яхта
+Байдарка
+Тук-тук | Авторикша
+Гондола | Гондола (лодка)
+Сапсан | Сапсан (поезд)
+
+# Космос
+Солнце
+Меркурий | Меркурий (планета)
+Венера | Венера (планета)
+Земля
+Луна
+Марс
+Юпитер
+Сатурн | Сатурн (планета)
+Уран | Уран (планета)
+Нептун | Нептун (планета)
+Плутон
+Комета Галлея
+Млечный Путь
+Галактика Андромеды
+Туманность Ориона
+Крабовидная туманность
+Солнечное затмение
+Полярное сияние
+Ио | Ио (спутник)
+Титан | Титан (спутник)
+
+# Космическая техника
+МКС | Международная космическая станция
+Спутник-1
+Восток | Восток (космический корабль)
+Союз | Союз (космический корабль)
+Буран | en:Buran (spacecraft)
+Спейс шаттл
+Сатурн-5
+Хаббл | Хаббл (телескоп)
+Джеймс Уэбб | Джеймс Уэбб (телескоп)
+Луноход-1
+Кьюриосити
+Станция «Мир» | Мир (орбитальная станция)
+Falcon 9
+Протон | Протон (ракета-носитель)
+Вояджер-1
+Байконур | en:Baikonur Cosmodrome
+Скафандр
+Аполлон-11 | Аполлон-11
+Starship | Starship (космическая система)
+Ангара | Ангара (семейство ракет-носителей)
+
+# Бытовая техника
+Холодильник
+Стиральная машина | en:Washing machine
+Микроволновая печь
+Пылесос | en:Vacuum cleaner
+Утюг
+Электрический чайник
+Тостер
+Фен | Фен (прибор)
+Кофеварка
+Блендер
+Мультиварка
+Посудомоечная машина
+Кондиционер | en:Air conditioning
+Вентилятор
+Кухонная плита
+Робот-пылесос
+Хлебопечка
+Соковыжималка
+Мясорубка
+Швейная машина
+
+# Ретро-вещи
+Граммофон
+Компакт-кассета
+Дискета
+Грампластинка
+Пейджер
+Тамагочи
+Game Boy
+Пишущая машинка
+Самовар
+Керосиновая лампа
+Счёты
+Арифмометр
+Видеомагнитофон
+Логарифмическая линейка
+Патефон
+Dendy
+ZX Spectrum
+Диафильм
+
+# Инструменты
+Молоток
+Отвёртка
+Гаечный ключ
+Ножовка
+Топор
+Дрель
+Шуруповёрт
+Рубанок | en:Hand plane
+Стамеска
+Напильник
+Рулетка | Рулетка (инструмент)
+Строительный уровень | en:Spirit level
+Тиски
+Кувалда
+Лопата
+Грабли
+Болгарка | Угловая шлифовальная машина
+Паяльник
+Штангенциркуль | en:Calipers
+Кирка | Кирка (инструмент)
+
+# Одежда и обувь
+Пиджак | en:Blazer
+Футболка
+Джинсы
+Свитер
+Кроссовки
+Сапоги | en:Boot
+Котелок | Котелок (шляпа)
+Цилиндр | Цилиндр (головной убор)
+Берет | en:Beret
+Тельняшка
+Галстук-бабочка
+Шорты
+Шлёпанцы
+Кеды | en:Plimsoll shoe
+Комбинезон | en:Overall
+Бейсболка
+
+# Игровые приставки
+PlayStation 2 | en:PlayStation 2
+PlayStation 5 | en:PlayStation 5
+Xbox One | en:Xbox One
+Nintendo Entertainment System | en:Nintendo Entertainment System
+Super Nintendo | en:Super Nintendo Entertainment System
+Nintendo 64 | en:Nintendo 64
+Nintendo DS | en:Nintendo DS
+Nintendo Wii | en:Wii
+Sega Mega Drive | en:Sega Genesis
+Atari 2600 | en:Atari 2600
+PlayStation Portable | en:PlayStation Portable
+Steam Deck | en:Steam Deck
+GameCube | en:GameCube
+Game Boy Advance | en:Game Boy Advance
+Magnavox Odyssey | en:Magnavox Odyssey
+
+# Строительная техника
+Экскаватор | en:Excavator
+Бульдозер | en:Bulldozer
+Автокран | en:Mobile crane
+Каток | en:Road roller
+Самосвал | en:Dump truck
+Бетономешалка | en:Concrete mixer
+Грейдер | en:Grader
+Погрузчик | en:Loader (equipment)
+Вилочный погрузчик | en:Forklift
+Экскаватор-погрузчик | en:Backhoe loader
+Асфальтоукладчик | en:Paver (vehicle)
+Трактор | en:Tractor
+Комбайн | en:Combine harvester
+Скрепер | en:Wheel tractor-scraper
+Буровая установка | en:Drilling rig
+Автовышка | en:Aerial work platform
+Сваебой | en:Pile driver
+Мини-экскаватор | en:Compact excavator
+
+# Танки и бронетехника
+Т-34
+Т-90
+Т-72
+ИС-2
+КВ-1
+Т-14 «Армата» | Т-14
+Тигр | Tiger I
+Пантера | Panther (танк)
+Шерман | M4 Sherman
+Абрамс | M1 Abrams
+Леопард 2 | Leopard 2
+Марк I | Mark I (танк)
+Рено FT | Renault FT
+Маус | Panzerkampfwagen VIII Maus
+БТР-80
+БМП-1
+Катюша | БМ-13
+Челленджер 2 | Challenger 2
+Меркава
+Т-26
+
+# Кухонная утварь
+Кастрюля
+Сковорода
+Дуршлаг
+Тёрка
+Скалка
+Венчик | en:Whisk
+Чеснокодавилка | en:Garlic press
+Разделочная доска | en:Cutting board
+Ступка | en:Mortar and pestle
+Шумовка | en:Skimmer (utensil)
+Сито | en:Sieve
+Казан
+Вок | en:Wok
+Турка | Джезва
+Френч-пресс | en:French press
+Консервный нож | en:Can opener
+Кухонные весы | en:Kitchen scale
+Пароварка | en:Food steamer
+
+# Мебель
+Диван | en:Couch
+Кресло-качалка | en:Rocking chair
+Комод | en:Chest of drawers
+Табурет | en:Stool (seat)
+Кровать | en:Bed
+Двухъярусная кровать | en:Bunk bed
+Тумбочка | en:Nightstand
+Трюмо | en:Vanity (furniture)
+Пуф | en:Ottoman (furniture)
+Кресло-мешок | en:Bean bag chair
+Гамак | en:Hammock
+Секретер | en:Secretary desk
+Банкетка | en:Bench (furniture)
+Книжный шкаф | en:Bookcase
+Шезлонг | en:Deckchair
+Кушетка | en:Chaise longue
+Колыбель | en:Cradle (bed)
+Письменный стол | en:Desk
+
+# Канцелярия
+Степлер | en:Stapler
+Скрепка | en:Paper clip
+Ластик | en:Eraser
+Точилка | en:Pencil sharpener
+Карандаш | en:Pencil
+Перьевая ручка | en:Fountain pen
+Шариковая ручка | en:Ballpoint pen
+Линейка | en:Ruler
+Транспортир | en:Protractor
+Циркуль | en:Compass (drawing tool)
+Дырокол | en:Hole punch
+Кнопка | en:Drawing pin
+Маркер | en:Marker pen
+Скотч | en:Pressure-sensitive tape
+Клей-карандаш | en:Glue stick
+Ножницы | en:Scissors
+Калькулятор | en:Calculator
+Глобус | en:Globe
+Пенал | en:Pencil case
+
+# Мотоциклы
+Урал | Урал (мотоцикл)
+ИЖ Планета | ИЖ Планета
+Ява | Jawa
+Минск | Минск (мотоцикл)
+Восход | Восход (мотоцикл)
+Vespa | en:Vespa
+Honda CB750 | en:Honda CB750
+Ducati Monster | en:Ducati Monster
+BMW R 1200 GS | en:BMW R1200GS
+Kawasaki Ninja | en:Kawasaki Ninja
+Yamaha YZF-R1 | en:Yamaha YZF-R1
+Чоппер | en:Chopper (motorcycle)
+Мотоцикл с коляской | en:Sidecar
+Мопед | en:Moped
+Мотокросс | en:Motocross
+Эндуро | en:Enduro motorcycle
+Трайк | en:Motorized tricycle
+Скутер | en:Scooter (motorcycle)
+Royal Enfield Bullet | en:Royal Enfield Bullet
+
+# Химические элементы
+Золото
+Серебро
+Медь
+Железо
+Ртуть
+Сера
+Алюминий
+Свинец
+Олово
+Платина
+Титан | Титан (элемент)
+Висмут
+Натрий
+Магний
+Цинк
+Кремний
+Йод
+Литий
+Галлий
